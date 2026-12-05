@@ -24,6 +24,11 @@ ScrollXBrowser improves the experience of watching X videos in desktop Firefox a
 
 **Reposts can be public.** For beta testing, use an account and post where a visible repost is appropriate. Check the confirmation or use the original post if you are unsure what was sent.
 
+## Known issues
+
+- **Bookmarks:** In 4.0.2, both triple-tapping **S** and clicking the viewer’s Bookmark button could fail to save the clip. The 4.0.3 fix is awaiting live verification. If a bookmark is missing, use the original post on X.
+- **Reposts:** In 4.0.2, the viewer sometimes showed a 404 or daily-limit message while reposting from the original post worked. The 4.0.3 changes are awaiting live verification. If the viewer reports an error, use **Open post on X** to check the repost state and repost there if needed.
+
 ## Site access and limitations
 
 Slideshow preferences are stored locally by the extension. It accesses `x.com` and `twitter.com` for the player and signed-in X requests. It reads public JavaScript bundles from `abs.twimg.com` as text to identify X’s web operations; the extension does not execute those bundles. Recommendations come from X, not from ScrollXBrowser. X can change its undocumented interfaces without notice, which can break Related Videos or post actions.
