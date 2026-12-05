@@ -29,11 +29,15 @@ The action menu closes after four seconds of inactivity.
 
 ## Known issues
 
-- **Bookmarks and reposts on recommended clips:** Previous builds encountered 404s and X errors on direct requests. The tester confirmed the 4.0.8 native-control handoff. 4.0.9 moves it to the background, which still needs live Firefox verification. If the viewer can’t confirm a change, check the original post on X.
+The current priority is reliable like, repost, and bookmark toggles, especially through the one-handed **S** gestures. The caption and attribution layout is suitable for now.
+
+- **Reposts and bookmarks on fetched clips.** The visible 4.0.8 handoff worked in testing. The 4.0.9 background handoff still needs live Firefox checks for both adding and undoing each action. If the viewer can’t confirm a change, check the original post through **Open post on X**.
+- **Like and unlike.** Liking worked consistently in earlier testing. Repeat the gesture to verify unlike, and check both directions on starting and fetched clips in the current build.
+- **Recommendation variety.** Similar clips can still recur after refreshing the page, which clears the viewer’s in-memory deduplication history. This is a lower-priority limitation.
 
 ## Collect a troubleshooting log
 
-Open the extension popup and turn on **Bookmark and repost log** before reproducing the issue. The log is off by default and keeps the latest 500 events in Firefox’s local extension storage. It records the input method, clip origin, native control availability, endpoint candidate counts, timing, and response structure. HTTP status and numeric X error codes are included when available. It excludes post IDs, account handles, URLs, cookies, and response text.
+Open the extension popup and turn on **Bookmark and repost log** before reproducing the issue. The log is off by default and keeps the latest 500 events in Firefox’s local extension storage. It records the input method, clip origin, native control availability, timing, and whether the background tab confirmed a change. For a like or unlike failure, record the steps, visible status, and actual state on X. It excludes post IDs, account handles, URLs, cookies, and response text.
 
 Use **Save log** to export a JSON file or **Clear log** to erase stored entries. Turning the switch off pauses recording and keeps the existing log available for export.
 
@@ -45,5 +49,6 @@ Slideshow preferences are stored locally by the extension. It accesses `x.com` a
 
 - [Changelog](CHANGELOG.md)
 - [Beta testing and release checklist](TESTING.md)
+- [Development priorities](DEVELOPMENT.md)
 
 Original Chrome extension by **Kurucowa**. The Firefox port and subsequent changes were developed with assistance from **OpenAI Codex**. Credit does not imply permission to redistribute the original code or icons; that is still being confirmed.
