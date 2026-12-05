@@ -47,6 +47,12 @@ For a bug, include exact steps, expected versus actual behaviour, and the visibl
 - [ ] Check the author name and username on starting and recommended clips. Expand a long caption, open a hashtag, and verify the next clip starts with a collapsed caption.
 - [ ] Follow and unfollow a test account from the caption and verify the state both in the viewer and on the author’s X profile.
 
+## Verify background actions and video attribution in 4.0.9
+
+- [ ] On a recommended clip, add and remove a repost and a bookmark. Check that the viewer remains focused and the temporary tab closes after each attempt. Verify the resulting state on X.
+- [ ] Check an original video and a post sharing someone else’s video. Verify that the caption author and the **From** account display the right pictures and that **From** opens the source post or profile.
+- [ ] If a background action fails, check that the viewer stays focused and that **Open post on X** opens the intended post.
+
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
