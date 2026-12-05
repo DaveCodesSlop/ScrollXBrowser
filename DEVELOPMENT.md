@@ -1,6 +1,6 @@
 # ScrollXBrowser development
 
-The current documented local build is **4.0.5 beta**. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
+The current documented local build is **4.0.6 beta**. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
 
 ## Local development and public GitHub
 
@@ -11,7 +11,7 @@ The current documented local build is **4.0.5 beta**. Related Videos has been tr
 
 ## Behaviour to preserve
 
-1. **Keep reposts deliberate.** One tap of **S** opens the action menu. Two quick taps like and three bookmark. To repost, open the menu, pause briefly, then hold **S** for 0.7 seconds. Holding **S** from a closed menu should only open it.
+1. **Keep reposts deliberate.** One tap of **S** opens the action menu. Two quick taps like and three bookmark. To repost, open the menu, pause briefly, then hold **S** for 0.7 seconds. Repeat the same gesture to undo an active action. Holding **S** from a closed menu should only open it.
 2. **Keep each action tied to its clip.** Navigating away cancels an unfinished shortcut. Once the viewer sends an action, it stays tied to the original post. If the action cannot be confirmed, show the available error details and offer **Open post on X** for the affected post.
 3. **Keep both playback modes usable.** Related Videos starts from the clicked clip and lets viewers revisit earlier clips in that session. Timeline Slideshow remains available from the toolbar if recommendations stop working.
 
@@ -19,7 +19,7 @@ The current documented local build is **4.0.5 beta**. Related Videos has been tr
 
 In 4.0.2, bookmarks could fail through both the shortcut and the viewer button. Reposts could show a 404 or daily-limit message even when reposting from the original post worked. In 4.0.3, the viewer uses X's own post controls when a matching post is on the page and updates how it handles bookmark and repost requests when those controls are unavailable. These changes still need live verification.
 
-Run the [4.0.5 endpoint checks](TESTING.md#verify-endpoint-selection-in-405) with the local build. The 4.0.4 log captured a bookmark 404 when the viewer used a direct request and a repost that returned HTTP 200 without confirmation. Verify bookmarks and reposts on X, including after moving away from the clip. Check that a deliberate hold sends one repost to the intended post and that a failed action links to that post.
+Run the [4.0.6 toggle checks](TESTING.md#verify-one-handed-toggles-in-406) with the local build. The 4.0.5 log captured bookmark 404s and repost errors with HTTP 200 and X code 226 on the direct request path. The tester could complete both actions from the original post. Verify each toggle on X and check that any failed action links to the intended post.
 
 ## Before distributing the extension
 
