@@ -1,0 +1,25 @@
+# Beta testing and release checklist
+
+## Verify 4.0.1 in desktop Firefox
+
+Use an existing private test build and a signed-in X test account. There is no installer in this repository. Record the browser and version, OS, extension version, and whether the issue happened in Related Videos or Timeline Slideshow.
+
+- [ ] Click a video post. Confirm the viewer starts with that exact clip and it loops.
+- [ ] Scroll down to load a recommended clip, then scroll up to return to the original. Click a different video from the timeline and check that it starts a fresh session.
+- [ ] On a recommended clip, open the **S** menu, then triple-tap **S** to bookmark. Scroll away immediately. Check X Bookmarks for the original clip, not the clip you scrolled to.
+- [ ] Repeat with a repost on a test post where a visible repost is appropriate. Verify it landed on the intended post, then undo it if needed.
+- [ ] Begin an action sequence and navigate away before it completes. Check that the unfinished sequence is cancelled.
+- [ ] If an action fails, confirm the error is useful and **Open post on X** leads to the affected post.
+- [ ] Start **Timeline Slideshow** from the toolbar and check it still browses the current page’s videos in order.
+- [ ] Check **A**, **D** and **Esc**. Verify that the selected action cannot apply to the next clip after scrolling.
+
+For a bug, include exact steps, expected versus actual behaviour, and the visible error text. Don’t include cookies, account tokens, or other private session data.
+
+## Before a public release
+
+- [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
+- [ ] Review site permissions and audit what signed-in requests transmit to X. Complete Firefox’s `browser_specific_settings.gecko.data_collection_permissions` declaration; local preference storage alone doesn’t settle this.
+- [ ] Pass the live Firefox checks above and decide whether the repost shortcut needs a safer default.
+- [ ] Prepare the package and any required reviewable source/build instructions, then submit for Mozilla signing.
+
+[Mozilla submission guide](https://extensionworkshop.com/documentation/publish/submitting-an-add-on/) · [Add-on policies](https://extensionworkshop.com/documentation/publish/add-on-policies/) · [Firefox manifest reference](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/browser_specific_settings)
