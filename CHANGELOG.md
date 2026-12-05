@@ -1,0 +1,28 @@
+# Changelog
+
+## 4.0.1 beta
+
+- Recognises more repost and bookmark confirmations. If X reports an action was already done, the viewer updates its button state to match.
+- An action already sent stays tied to its original post if you scroll away.
+- Failures show the available details from X and offer an **Open post on X** link.
+- Response handling and post association were tested with simulated responses; live standard Firefox verification is pending.
+
+## 4.0
+
+- Added **Related Videos**, starting from the clicked clip and using X’s recommendations for subsequent clips.
+- Added mouse-wheel, swipe and up/down arrow navigation in the new mode. Scrolling back revisits clips from the current session.
+- Kept **Timeline Slideshow** available from the toolbar.
+
+## 3.2
+
+- Added the **S** post actions menu for like, repost and bookmark.
+- Each tap sequence triggers only one action. Leaving the clip cancels any unfinished sequence.
+
+## 3.1
+
+- Grouped Previous, Bookmark and Next for one-handed use.
+- Added **A** and **D** navigation while retaining the left and right arrow keys.
+
+## Firefox port of Chrome 3.0
+
+- Adapted the extension for Gecko, removed the Chrome Web Store update configuration and moved slideshow preferences to local extension storage.
