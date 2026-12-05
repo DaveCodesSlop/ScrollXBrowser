@@ -2,7 +2,7 @@
 
 ScrollXBrowser improves the experience of watching X videos in desktop Firefox and Firefox-based browsers. It is an unofficial port of Kurucowa’s [Twitter Video Slideshow for Chrome](https://chromewebstore.google.com/detail/twitter-video-slideshow/nnifcjjmjcchfkjbliiedjeapekeogoi).
 
-**Current version: 4.0.1 beta.** This private repository contains the project documentation. The extension source and XPI are not distributed here, and this is not a Mozilla Add-ons release. Related Videos has been tried in Zen; live verification of the 4.0.1 fixes in standard desktop Firefox is still pending.
+**Current version: 4.0.2 beta.** This private repository contains the project documentation. The extension source and XPI are not distributed here, and this is not a Mozilla Add-ons release. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending.
 
 ## How it works
 
@@ -17,7 +17,9 @@ ScrollXBrowser improves the experience of watching X videos in desktop Firefox a
 | **A** / **D** | Previous / next clip |
 | Scroll up / down | Previous / next clip in Related Videos |
 | **S** | Open the post actions menu |
-| **S** once, twice, or three times with the menu open | Like, repost, or bookmark, respectively. Tap quickly for multiple taps. |
+| **S** twice quickly | Like the current clip with the menu open or closed |
+| **S** three times quickly | Bookmark the current clip with the menu open or closed |
+| Hold **S** for 0.7 seconds | Repost the current clip. Open the menu first and pause briefly before holding. |
 | **Esc** | Close the action menu, then the viewer |
 
 **Reposts can be public.** For beta testing, use an account and post where a visible repost is appropriate. Check the confirmation or use the original post if you are unsure what was sent.
