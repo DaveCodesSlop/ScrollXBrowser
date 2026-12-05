@@ -2,11 +2,11 @@
 
 ScrollXBrowser improves the experience of watching X videos in desktop Firefox and Firefox-based browsers. It is an unofficial port of Kurucowa’s [Twitter Video Slideshow for Chrome](https://chromewebstore.google.com/detail/twitter-video-slideshow/nnifcjjmjcchfkjbliiedjeapekeogoi).
 
-**Current version: 4.0.6 beta.** This repository contains the project documentation. The extension source and XPI are not distributed here, and this is not a Mozilla Add-ons release. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending.
+**Current version: 4.0.7 beta.** This repository contains the project documentation. The extension source and XPI are not distributed here, and this is not a Mozilla Add-ons release. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending.
 
 ## How it works
 
-- **Related Videos:** Click a video on X to open a full-window viewer, starting with the clip you chose. Scroll down for X’s next recommendation or up to revisit clips in this session. Each clip loops until you move on. This mode requires a signed-in X session.
+- **Related Videos:** Click a video on X to open a full-window viewer, starting with the clip you chose. Scroll down for X’s next recommendation or up to revisit clips in this session. Each clip loops until you move on. New recommendations skip recently viewed posts and matching video IDs in the current tab. This mode requires a signed-in X session.
 - **Timeline Slideshow:** Choose **Start Timeline Slideshow** in the toolbar popup to play videos from the current page in order. Use this mode if Related Videos stops working.
 - **Post actions:** Like, repost or bookmark the current clip. If X rejects an action, the viewer shows the available error details and links to the original post.
 
@@ -22,16 +22,18 @@ ScrollXBrowser improves the experience of watching X videos in desktop Firefox a
 | Hold **S** for 0.7 seconds | Repost or undo a repost. Open the menu first and pause briefly before holding. |
 | **Esc** | Close the action menu, then the viewer |
 
+The action menu closes after four seconds of inactivity.
+
 **Reposts can be public.** For beta testing, use an account and post where a visible repost is appropriate. Check the confirmation or use the original post if you are unsure what was sent.
 
 ## Known issues
 
 - **Bookmarks:** The 4.0.5 test log captured two bookmark requests that returned HTTP 404 without a usable alternate endpoint. Saving through X’s own controls on the original post worked in testing.
-- **Reposts:** The 4.0.5 test log captured two repost requests that returned HTTP 200 with X error code 226. Reposting from the original post worked in testing. If the viewer reports an error, use **Open post on X** to check the repost state before trying again.
+- **Reposts:** In the 4.0.6 log, all three attempts using X’s on-page controls showed the expected state change. Ten of eleven direct requests failed, including four HTTP 404s and six HTTP 200 responses without confirmation. Use **Open post on X** to check the state and complete the action on X if needed.
 
 ## Collect a troubleshooting log
 
-Open the extension popup and turn on **Bookmark and repost log** before reproducing the issue. The log is off by default and keeps the latest 500 events in Firefox’s local extension storage. It records the input method, action path, and outcome, including HTTP status and numeric X error codes when available. It excludes post IDs, account handles, URLs, cookies, and response text.
+Open the extension popup and turn on **Bookmark and repost log** before reproducing the issue. The log is off by default and keeps the latest 500 events in Firefox’s local extension storage. It records the input method, clip origin, native control availability, endpoint candidate counts, timing, and response structure. HTTP status and numeric X error codes are included when available. It excludes post IDs, account handles, URLs, cookies, and response text.
 
 Use **Save log** to export a JSON file or **Clear log** to erase stored entries. Turning the switch off pauses recording and keeps the existing log available for export.
 
