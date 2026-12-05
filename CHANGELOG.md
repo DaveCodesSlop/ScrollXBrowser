@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.0.4 beta
+
+- Add an optional local bookmark and repost log with JSON export and a clear button.
+
 ## 4.0.3 beta
 
 - Use X’s own post controls when the displayed clip has a matching post on the page.
