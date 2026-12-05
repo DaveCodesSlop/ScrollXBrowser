@@ -1,2 +1,34 @@
 # ScrollXBrowser
-A Firefox browser extension to improve the user experience of X in desktop Firefox web browsers. 
+
+ScrollXBrowser improves the experience of watching X videos in desktop Firefox and Firefox-based browsers. It is an unofficial port of Kurucowa’s [Twitter Video Slideshow for Chrome](https://chromewebstore.google.com/detail/twitter-video-slideshow/nnifcjjmjcchfkjbliiedjeapekeogoi).
+
+**Current version: 4.0.1 beta.** This private repository contains the project documentation. The extension source and XPI are not distributed here, and this is not a Mozilla Add-ons release. Related Videos has been tried in Zen; live verification of the 4.0.1 fixes in standard desktop Firefox is still pending.
+
+## How it works
+
+- **Related Videos:** Click a video on X to open a full-window viewer, starting with the clip you chose. Scroll down for X’s next recommendation or up to revisit clips in this session. Each clip loops until you move on. This mode requires a signed-in X session.
+- **Timeline Slideshow:** Choose **Start Timeline Slideshow** in the toolbar popup to play videos from the current page in order. Use this mode if Related Videos stops working.
+- **Post actions:** Like, repost or bookmark the current clip. If X rejects an action, the viewer shows the available error details and links to the original post.
+
+## Controls
+
+| Control | Action |
+| --- | --- |
+| **A** / **D** | Previous / next clip |
+| Scroll up / down | Previous / next clip in Related Videos |
+| **S** | Open the post actions menu |
+| **S** once, twice, or three times with the menu open | Like, repost, or bookmark, respectively. Tap quickly for multiple taps. |
+| **Esc** | Close the action menu, then the viewer |
+
+**Reposts can be public.** For beta testing, use an account and post where a visible repost is appropriate. Check the confirmation or use the original post if you are unsure what was sent.
+
+## Site access and limitations
+
+Slideshow preferences are stored locally by the extension. It accesses `x.com` and `twitter.com` for the player and signed-in X requests. It reads public JavaScript bundles from `abs.twimg.com` as text to identify X’s web operations; the extension does not execute those bundles. Recommendations come from X, not from ScrollXBrowser. X can change its undocumented interfaces without notice, which can break Related Videos or post actions.
+
+## Project notes
+
+- [Changelog](CHANGELOG.md)
+- [Beta testing and release checklist](TESTING.md)
+
+Original Chrome extension by **Kurucowa**. The Firefox port and subsequent changes were developed with assistance from **OpenAI Codex**. Credit does not imply permission to redistribute the original code or icons; that is still being confirmed.
