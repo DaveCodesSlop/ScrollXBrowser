@@ -2,7 +2,7 @@
 
 ScrollXBrowser improves the experience of watching X videos in desktop Firefox and Firefox-based browsers. It is an unofficial port of Kurucowa’s [Twitter Video Slideshow for Chrome](https://chromewebstore.google.com/detail/twitter-video-slideshow/nnifcjjmjcchfkjbliiedjeapekeogoi).
 
-**Current version: 4.0.5 beta.** This repository contains the project documentation. The extension source and XPI are not distributed here, and this is not a Mozilla Add-ons release. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending.
+**Current version: 4.0.6 beta.** This repository contains the project documentation. The extension source and XPI are not distributed here, and this is not a Mozilla Add-ons release. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending.
 
 ## How it works
 
@@ -17,17 +17,17 @@ ScrollXBrowser improves the experience of watching X videos in desktop Firefox a
 | **A** / **D** | Previous / next clip |
 | Scroll up / down | Previous / next clip in Related Videos |
 | **S** | Open the post actions menu |
-| **S** twice quickly | Like the current clip with the menu open or closed |
-| **S** three times quickly | Bookmark the current clip with the menu open or closed |
-| Hold **S** for 0.7 seconds | Repost the current clip. Open the menu first and pause briefly before holding. |
+| **S** twice quickly | Like or unlike the current clip with the menu open or closed |
+| **S** three times quickly | Add or remove a bookmark with the menu open or closed |
+| Hold **S** for 0.7 seconds | Repost or undo a repost. Open the menu first and pause briefly before holding. |
 | **Esc** | Close the action menu, then the viewer |
 
 **Reposts can be public.** For beta testing, use an account and post where a visible repost is appropriate. Check the confirmation or use the original post if you are unsure what was sent.
 
 ## Known issues
 
-- **Bookmarks:** A 4.0.4 test log captured a bookmark request that returned HTTP 404 after the shortcut triggered. Earlier attempts using X’s on-page controls showed the expected button changes. 4.0.5 prefers endpoints already used by X in the current tab. This change awaits live verification. If a bookmark is missing, use the original post on X.
-- **Reposts:** The viewer has shown 404 and daily-limit messages while reposting from the original post worked. The 4.0.4 log also captured a request that returned HTTP 200 without a confirmed repost. If the viewer reports an error, use **Open post on X** to check the repost state before trying again.
+- **Bookmarks:** The 4.0.5 test log captured two bookmark requests that returned HTTP 404 without a usable alternate endpoint. Saving through X’s own controls on the original post worked in testing.
+- **Reposts:** The 4.0.5 test log captured two repost requests that returned HTTP 200 with X error code 226. Reposting from the original post worked in testing. If the viewer reports an error, use **Open post on X** to check the repost state before trying again.
 
 ## Collect a troubleshooting log
 
