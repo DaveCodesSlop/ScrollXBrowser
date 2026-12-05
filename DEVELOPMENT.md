@@ -1,18 +1,25 @@
-# Development while permission is pending
+# ScrollXBrowser development
 
-Keep the existing 4.0.1 beta checkout in local Git with no push remote. Use this private GitHub repository for project notes, a bug backlog, and original work that does not include material from the Chrome extension. Do not push the port's source, history, patches, original icons, or packaged builds (including XPIs and ZIPs). A private repository is not the same thing as local storage.
+The current documented local build is **4.0.3 beta**. Related Videos has been tried in Zen. Live verification of 4.0.3 in standard desktop Firefox is pending. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
 
-## Keep the two checkouts separate
+## Local development and public GitHub
 
-- In the beta checkout, run `git remote -v` before committing or pushing anything. If it is not already a Git repo, `git init` gives it local history without creating a remote. Review what you stage; do not commit session data, debug captures with credentials, or build archives.
-- Use a separate clone of this repository for shareable work. Do not connect the local beta checkout to it by adding a remote or by merging the beta's history.
-- If the developer grants permission, check that it covers GitHub hosting as well as any intended public source release and Mozilla distribution. Confirm what is covered separately for the code and icons, and retain any required notices. If the icons are not covered, replace them with original ones before uploading a build that includes them.
-- If permission is unavailable, use the behaviour spec below for an independent implementation. Do not reuse the port's code, assets, or patches.
+- Use the local beta checkout for extension development and testing. Run `git remote -v` from that checkout to confirm it has no push remote.
+- Use a separate clone of this public GitHub repository for documentation, bug reports, and original work that contains no material from the Chrome extension. Keep the port's source, patches, Git history, original icons, and packaged builds (including XPIs and ZIPs) in the local workflow while redistribution permission is pending.
+- In public bug reports, record the browser and version, OS, extension version, playback mode, steps to reproduce, expected and actual behaviour, and visible error text. Keep request headers, credentials, other private session data, and source excerpts out of reports.
 
-## Next beta decisions
+## Behaviour to preserve
 
-1. **Make repost deliberate.** Keep one-handed controls, but require an explicit selection to repost. While a shortcut sequence is incomplete, it must not trigger a public repost. Verify that a cancelled bookmark gesture leaves the post unchanged.
-2. **Keep actions tied to the chosen clip.** Once an action is committed, moving to another clip must not change its target. A failed action should identify the affected post and let the viewer continue.
-3. **Keep timeline playback usable when recommendations fail.** Start Related Videos from the clicked clip, preserve backward navigation within the session, and keep Timeline Slideshow available separately. A recommendation failure should not move the viewer to an unrelated clip without explanation.
+1. **Keep reposts deliberate.** One tap of **S** opens the action menu. Two quick taps like and three bookmark. To repost, open the menu, pause briefly, then hold **S** for 0.7 seconds. Holding **S** from a closed menu should only open it.
+2. **Keep each action tied to its clip.** Navigating away cancels an unfinished shortcut. Once the viewer sends an action, it stays tied to the original post. If the action cannot be confirmed, show the available error details and offer **Open post on X** for the affected post.
+3. **Keep both playback modes usable.** Related Videos starts from the clicked clip and lets viewers revisit earlier clips in that session. Timeline Slideshow remains available from the toolbar if recommendations stop working.
 
-Use the [desktop Firefox checklist](TESTING.md) for live tests. For GitHub notes, capture the expected and actual behaviour rather than copying source, request headers, credentials, or private account data.
+## Next beta priorities
+
+In 4.0.2, bookmarks could fail through both the shortcut and the viewer button. Reposts could show a 404 or daily-limit message even when reposting from the original post worked. In 4.0.3, the viewer uses X's own post controls when a matching post is on the page and updates how it handles bookmark and repost requests when those controls are unavailable. These changes still need live verification.
+
+Run the [desktop Firefox checklist](TESTING.md#verify-403-in-desktop-firefox) with the local 4.0.3 build. Check bookmark add and remove on a starting clip, a recommended clip, and a Timeline Slideshow clip. Verify the actual state on X, including after moving away from a clip. Check that a deliberate hold sends one repost to the intended post and that a failed action links to the correct post.
+
+## Before distributing the extension
+
+Confirm separately what permission covers for the original Chrome code and icons, including public GitHub hosting and Mozilla distribution. Retain any required notices. If permission covers the code but excludes the icons, replace them with original assets before distributing a build. If the port cannot be redistributed, the behaviour above can guide an independent implementation using original code and assets. See the [public release checklist](TESTING.md#before-a-public-release) for the remaining release work.
