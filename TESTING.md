@@ -17,6 +17,12 @@ Use an existing private test build and a signed-in X test account. There is no i
 
 For a bug, include exact steps, expected versus actual behaviour, and the visible error text. Don’t include cookies, account tokens, or other private session data.
 
+## Verify the 4.0.4 troubleshooting log
+
+- [ ] Confirm a fresh installation has logging off and that **Save log** reports no entries after a bookmark or repost attempt.
+- [ ] Enable **Bookmark and repost log** in the popup, try the bookmark shortcut and toolbar button, then make a deliberate repost on a test post. Export the log and verify it identifies the input method and shows the outcome for each attempt.
+- [ ] Reopen the popup and export again to check persistence. Turn logging off and verify that another attempt adds no entries. Use **Clear log** and verify there is nothing left to export.
+
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
