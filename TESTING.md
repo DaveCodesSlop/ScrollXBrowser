@@ -34,6 +34,12 @@ For a bug, include exact steps, expected versus actual behaviour, and the visibl
 - [ ] Open the menu and hold **S** to repost a test post. Release **S** and repeat the hold to undo the repost. Verify both changes on X.
 - [ ] Repeat on the starting clip and on a recommended clip. If an action fails, export the log and check the post directly on X.
 
+## Verify menu timeout, recommendations, and logging in 4.0.7
+
+- [ ] Open the action menu and leave it idle for four seconds. Verify that interacting with the menu resets the timer and that the hold and tap gestures still work before it closes.
+- [ ] Watch several recommendations, then start another viewer session in the same tab. Check for repeated posts or the same video shared in different posts. Verify that scrolling backward still revisits clips from the active session.
+- [ ] With logging enabled, compare attempts on the starting clip and on clips fetched by the viewer. Check that the export shows clip origin, native control availability, and response structure for failures.
+
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
