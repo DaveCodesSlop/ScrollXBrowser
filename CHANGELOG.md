@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.0.8 beta
+
+- Use X’s native repost and bookmark controls. For a recommendation without an on-page control, open the exact post in a new tab and use the native control there.
+- Add an expandable caption with the author’s name, username, hashtag links, and a follow control that uses the author’s X profile.
+
 ## 4.0.7 beta
 
 - Close the one-handed action menu after four seconds of inactivity.
