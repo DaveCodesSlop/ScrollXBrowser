@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.0.9 beta
+
+- Use a temporary background tab for reposts and bookmarks on fetched clips so the viewer stays in focus.
+- Show the author’s profile picture and a separate **From** link with the source account’s picture and display name when X provides attribution.
+
 ## 4.0.8 beta
 
 - Use X’s native repost and bookmark controls. For a recommendation without an on-page control, open the exact post in a new tab and use the native control there.
