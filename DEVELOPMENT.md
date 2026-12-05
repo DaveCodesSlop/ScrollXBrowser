@@ -1,11 +1,12 @@
 # ScrollXBrowser development
 
-The current documented local build is **4.0.3 beta**. Related Videos has been tried in Zen. Live verification of 4.0.3 in standard desktop Firefox is pending. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
+The current documented local build is **4.0.5 beta**. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
 
 ## Local development and public GitHub
 
 - Use the local beta checkout for extension development and testing. Run `git remote -v` from that checkout to confirm it has no push remote.
 - Use a separate clone of this public GitHub repository for documentation, bug reports, and original work that contains no material from the Chrome extension. Keep the port's source, patches, Git history, original icons, and packaged builds (including XPIs and ZIPs) in the local workflow while redistribution permission is pending.
+- With each new local test build, commit the current version, changelog, and any applicable testing or known-issue updates to public GitHub. Keep the extension source, XPI, and exported logs in the local workflow.
 - In public bug reports, record the browser and version, OS, extension version, playback mode, steps to reproduce, expected and actual behaviour, and visible error text. Keep request headers, credentials, other private session data, and source excerpts out of reports.
 
 ## Behaviour to preserve
@@ -18,7 +19,7 @@ The current documented local build is **4.0.3 beta**. Related Videos has been tr
 
 In 4.0.2, bookmarks could fail through both the shortcut and the viewer button. Reposts could show a 404 or daily-limit message even when reposting from the original post worked. In 4.0.3, the viewer uses X's own post controls when a matching post is on the page and updates how it handles bookmark and repost requests when those controls are unavailable. These changes still need live verification.
 
-Run the [desktop Firefox checklist](TESTING.md#verify-403-in-desktop-firefox) with the local 4.0.3 build. Check bookmark add and remove on a starting clip, a recommended clip, and a Timeline Slideshow clip. Verify the actual state on X, including after moving away from a clip. Check that a deliberate hold sends one repost to the intended post and that a failed action links to the correct post.
+Run the [4.0.5 endpoint checks](TESTING.md#verify-endpoint-selection-in-405) with the local build. The 4.0.4 log captured a bookmark 404 when the viewer used a direct request and a repost that returned HTTP 200 without confirmation. Verify bookmarks and reposts on X, including after moving away from the clip. Check that a deliberate hold sends one repost to the intended post and that a failed action links to that post.
 
 ## Before distributing the extension
 
