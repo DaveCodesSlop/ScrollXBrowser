@@ -2,14 +2,14 @@
 
 ScrollXBrowser improves the experience of watching X videos in desktop Firefox and Firefox-based browsers. It is an unofficial port of Kurucowa’s [Twitter Video Slideshow for Chrome](https://chromewebstore.google.com/detail/twitter-video-slideshow/nnifcjjmjcchfkjbliiedjeapekeogoi).
 
-**Current version: 4.0.8 beta.** This repository contains the project documentation. The extension source and XPI are not distributed here, and this is not a Mozilla Add-ons release. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending.
+**Current version: 4.0.9 beta.** This repository contains the project documentation. The extension source and XPI are not distributed here, and this is not a Mozilla Add-ons release. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending.
 
 ## How it works
 
 - **Related Videos:** Click a video on X to open a full-window viewer, starting with the clip you chose. Scroll down for X’s next recommendation or up to revisit clips in this session. Each clip loops until you move on. New recommendations skip recently viewed posts and matching video IDs in the current tab. This mode requires a signed-in X session.
 - **Timeline Slideshow:** Choose **Start Timeline Slideshow** in the toolbar popup to play videos from the current page in order. Use this mode if Related Videos stops working.
-- **Post actions:** The viewer uses X’s own controls for reposts and bookmarks. If the matching control is absent, it opens the exact post in a new tab and checks whether the native control changed state.
-- **Post captions:** See the author’s name and username, expand long captions, and open hashtags on X. The follow button opens the author’s profile and uses X’s own follow control. When the current follow state is unknown, it requests a follow.
+- **Post actions:** The viewer uses X’s own controls for reposts and bookmarks. If the matching control is absent, it loads the exact post in a temporary background tab and checks whether the native control changed state while the viewer stays in focus.
+- **Post captions:** See the author’s profile picture, name, and username, expand long captions, and open hashtags on X. A **From** link shows the video’s source account when X identifies it. The follow button opens the author’s profile and uses X’s own follow control. When the current follow state is unknown, it requests a follow.
 
 ## Controls
 
@@ -29,7 +29,7 @@ The action menu closes after four seconds of inactivity.
 
 ## Known issues
 
-- **Bookmarks and reposts on recommended clips:** Previous builds encountered 404s and X errors on direct requests. 4.0.8 uses the original post’s native controls instead. Live Firefox verification is pending. If the viewer can’t confirm a change, check the original post on X.
+- **Bookmarks and reposts on recommended clips:** Previous builds encountered 404s and X errors on direct requests. The tester confirmed the 4.0.8 native-control handoff. 4.0.9 moves it to the background, which still needs live Firefox verification. If the viewer can’t confirm a change, check the original post on X.
 
 ## Collect a troubleshooting log
 
