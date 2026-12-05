@@ -17,9 +17,11 @@ The current documented local build is **4.0.9 beta**. Related Videos has been tr
 
 ## Next beta priorities
 
-In 4.0.2, bookmarks could fail through both the shortcut and the viewer button. Reposts could show a 404 or daily-limit message even when reposting from the original post worked. In 4.0.3, the viewer uses X's own post controls when a matching post is on the page and updates how it handles bookmark and repost requests when those controls are unavailable. These changes still need live verification.
+Stabilise like, repost, and bookmark toggles, with the one-handed **S** controls as the primary test path. Defer caption and other UI refinements while validating post actions.
 
-Run the [4.0.9 background action and attribution checks](TESTING.md#verify-background-actions-and-video-attribution-in-409). The visible 4.0.8 native-control handoff worked in testing. Check the resulting state after the 4.0.9 temporary tab closes, and compare attribution with the original post’s media source.
+- The visible native-control handoff for fetched clips worked in 4.0.8. In 4.0.9, reposts and bookmarks use a temporary background tab when the native control is unavailable on the viewer page. Verify both directions against the actual state on X, including after the tab closes.
+- Liking was consistent in earlier testing. Verify like and unlike in the current build across playback modes and compare the shortcut with the viewer button.
+- Use the [4.0.9 post-action checklist](TESTING.md#verify-post-actions-in-409) to reproduce failures. Compare gesture recognition, target selection, and confirmation, and record whether X’s own controls work on the same post.
 
 ## Before distributing the extension
 
