@@ -23,6 +23,11 @@ For a bug, include exact steps, expected versus actual behaviour, and the visibl
 - [ ] Enable **Bookmark and repost log** in the popup, try the bookmark shortcut and toolbar button, then make a deliberate repost on a test post. Export the log and verify it identifies the input method and shows the outcome for each attempt.
 - [ ] Reopen the popup and export again to check persistence. Turn logging off and verify that another attempt adds no entries. Use **Clear log** and verify there is nothing left to export.
 
+## Verify endpoint selection in 4.0.5
+
+- [ ] Enable **Bookmark and repost log**. On a starting clip, bookmark through X’s own controls, then try the viewer’s bookmark shortcut on a recommended clip whose post is absent from the page. Verify whether it appears in X Bookmarks.
+- [ ] If an action fails, export the log and record whether it shows `endpoint-observed`, `endpoint-accepted`, or `endpoint-bundle`, along with the response status and visible error text. Check whether **Open post on X** opens the intended post.
+
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
