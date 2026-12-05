@@ -1,63 +1,40 @@
 # Beta testing and release checklist
 
-## Verify 4.0.3 in desktop Firefox
+## Verify post actions in 4.0.9
 
-Use an existing private test build and a signed-in X test account. There is no installer in this repository. Record the browser and version, OS, extension version, and whether the issue happened in Related Videos or Timeline Slideshow.
+Use the local 4.0.9 beta and a signed-in X test account. Cover a starting clip, a fetched recommendation whose post is absent from the page, and a Timeline Slideshow clip. Use a test post where a visible repost is appropriate.
 
-- [ ] Click a video post. Confirm the viewer starts with that exact clip and it loops.
-- [ ] Scroll down to load a recommended clip, then scroll up to return to the original. Click a different video from the timeline and check that it starts a fresh session.
-- [ ] Tap **S** once and verify that it opens the menu without changing the post. Double-tap **S** with the menu closed and again with it already open. Verify that each double-tap only likes the current clip.
-- [ ] On a recommended clip, triple-tap **S** with the menu closed. Scroll away immediately. Check that X Bookmarks contains the original clip and that the clip's like and repost states stay the same. Repeat with the menu already open.
-- [ ] Use the viewer’s Bookmark button to add and remove a bookmark on the starting clip, a recommended clip, and a Timeline Slideshow clip. Verify each change in X.
-- [ ] On a test post where a visible repost is appropriate, hold **S** from a closed menu and verify that it only opens the menu. Release **S**, then hold it for 0.7 seconds with the menu open. Verify that one repost lands on the intended post, then undo it if needed.
-- [ ] Begin an action sequence and navigate away before it completes. Check that the unfinished sequence is cancelled.
-- [ ] If an action fails, confirm the error is useful and **Open post on X** leads to the affected post.
-- [ ] Start **Timeline Slideshow** from the toolbar and check it still browses the current page’s videos in order.
-- [ ] Check **A**, **D** and **Esc**. Verify that the selected action cannot apply to the next clip after scrolling.
+| Input | Check on X |
+| --- | --- |
+| Tap **S** once | The menu opens and the post state stays the same. |
+| Double-tap **S**, then repeat | The first gesture likes and the second unlikes. Repeat with the menu initially open and initially closed. |
+| Triple-tap **S**, then repeat | The first gesture saves a bookmark and the second removes it. The like and repost states stay the same. |
+| Hold **S** with the menu initially closed | The menu opens and the repost state stays the same. |
+| Pause with the menu open, hold **S** for 0.7 seconds, then repeat | The first hold reposts and the second undoes the repost. |
 
-For a bug, include exact steps, expected versus actual behaviour, and the visible error text. Don’t include cookies, account tokens, or other private session data.
+- [ ] Compare the shortcut results with the corresponding viewer buttons and the native controls on the original post.
+- [ ] For reposting and bookmarking fetched clips, verify the viewer stays focused, the temporary tab closes, and the state on X matches the viewer.
+- [ ] Navigate away during an incomplete gesture, then repeat after an action has been sent. Verify the incomplete gesture is cancelled and the sent action stays tied to its original post.
+- [ ] Leave the menu idle for four seconds, then repeat while interacting with it. Check that it closes on inactivity and the timer resets on interaction.
+- [ ] When an action cannot be confirmed, verify that **Open post on X** leads to the intended post.
 
-## Verify the 4.0.4 troubleshooting log
+## Capture a failure
 
-- [ ] Confirm a fresh installation has logging off and that **Save log** reports no entries after a bookmark or repost attempt.
-- [ ] Enable **Bookmark and repost log** in the popup, try the bookmark shortcut and toolbar button, then make a deliberate repost on a test post. Export the log and verify it identifies the input method and shows the outcome for each attempt.
-- [ ] Reopen the popup and export again to check persistence. Turn logging off and verify that another attempt adds no entries. Use **Clear log** and verify there is nothing left to export.
+Use the [troubleshooting log](README.md#collect-a-troubleshooting-log) for bookmark and repost failures. Record the browser and version, OS, extension version, playback mode, whether it was the starting clip or a recommendation, input method, expected and actual result, and visible error text. Compare with the state on X. For like or unlike failures, capture the same details in writing. Keep exports and private session information in the local workflow.
 
-## Verify endpoint selection in 4.0.5
+- [ ] Check that logging is off by default, that exported entries persist after reopening the popup, and that pausing preserves existing entries. Confirm that **Clear log** removes them.
 
-- [ ] Enable **Bookmark and repost log**. On a starting clip, bookmark through X’s own controls, then try the viewer’s bookmark shortcut on a recommended clip whose post is absent from the page. Verify whether it appears in X Bookmarks.
-- [ ] If an action fails, export the log and record whether it shows `endpoint-observed`, `endpoint-accepted`, or `endpoint-bundle`, along with the response status and visible error text. Check whether **Open post on X** opens the intended post.
+## Playback and caption regression checks
 
-## Verify one-handed toggles in 4.0.6
-
-- [ ] Double-tap **S** to like, then repeat to unlike. Triple-tap **S** to save a bookmark, then repeat to remove it.
-- [ ] Open the menu and hold **S** to repost a test post. Release **S** and repeat the hold to undo the repost. Verify both changes on X.
-- [ ] Repeat on the starting clip and on a recommended clip. If an action fails, export the log and check the post directly on X.
-
-## Verify menu timeout, recommendations, and logging in 4.0.7
-
-- [ ] Open the action menu and leave it idle for four seconds. Verify that interacting with the menu resets the timer and that the hold and tap gestures still work before it closes.
-- [ ] Watch several recommendations, then start another viewer session in the same tab. Check for repeated posts or the same video shared in different posts. Verify that scrolling backward still revisits clips from the active session.
-- [ ] With logging enabled, compare attempts on the starting clip and on clips fetched by the viewer. Check that the export shows clip origin, native control availability, and response structure for failures.
-
-## Verify native actions and post captions in 4.0.8
-
-- [ ] Repost and bookmark a starting clip, then undo both actions. Confirm each change on X.
-- [ ] Repeat on a recommended clip whose post is absent from the page. Check that the new tab opens the exact post, the action toggles there, and the viewer stays on the same clip when you return.
-- [ ] Check the author name and username on starting and recommended clips. Expand a long caption, open a hashtag, and verify the next clip starts with a collapsed caption.
-- [ ] Follow and unfollow a test account from the caption and verify the state both in the viewer and on the author’s X profile.
-
-## Verify background actions and video attribution in 4.0.9
-
-- [ ] On a recommended clip, add and remove a repost and a bookmark. Check that the viewer remains focused and the temporary tab closes after each attempt. Verify the resulting state on X.
-- [ ] Check an original video and a post sharing someone else’s video. Verify that the caption author and the **From** account display the right pictures and that **From** opens the source post or profile.
-- [ ] If a background action fails, check that the viewer stays focused and that **Open post on X** opens the intended post.
+- [ ] Open the intended starting clip and check that it loops. Scroll forward and backward in Related Videos, start a fresh session from a different clip, and verify Timeline Slideshow follows the page order.
+- [ ] Check **A**, **D**, and **Esc**. Confirm that scrolling backward still revisits the clips in the current session.
+- [ ] Check a long caption, hashtag links, the author’s picture and username, and the **From** link on a video with source attribution. Verify follow and unfollow on a test account.
 
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
 - [ ] Review site permissions and audit what signed-in requests transmit to X. Complete Firefox’s `browser_specific_settings.gecko.data_collection_permissions` declaration; local preference storage alone doesn’t settle this.
-- [ ] Pass the live Firefox checks above and decide whether the repost shortcut needs a safer default.
+- [ ] Pass the live Firefox post-action and playback checks above.
 - [ ] Prepare the package and any required reviewable source/build instructions, then submit for Mozilla signing.
 
 [Mozilla submission guide](https://extensionworkshop.com/documentation/publish/submitting-an-add-on/) · [Add-on policies](https://extensionworkshop.com/documentation/publish/add-on-policies/) · [Firefox manifest reference](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/browser_specific_settings)
