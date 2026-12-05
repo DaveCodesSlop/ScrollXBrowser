@@ -1,6 +1,6 @@
 # ScrollXBrowser development
 
-The current documented local build is **4.0.8 beta**. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
+The current documented local build is **4.0.9 beta**. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
 
 ## Local development and public GitHub
 
@@ -19,7 +19,7 @@ The current documented local build is **4.0.8 beta**. Related Videos has been tr
 
 In 4.0.2, bookmarks could fail through both the shortcut and the viewer button. Reposts could show a 404 or daily-limit message even when reposting from the original post worked. In 4.0.3, the viewer uses X's own post controls when a matching post is on the page and updates how it handles bookmark and repost requests when those controls are unavailable. These changes still need live verification.
 
-Run the [4.0.8 native action and caption checks](TESTING.md#verify-native-actions-and-post-captions-in-408) with the local build. Test the exact-post handoff for extension-fetched clips and verify each resulting state on X.
+Run the [4.0.9 background action and attribution checks](TESTING.md#verify-background-actions-and-video-attribution-in-409). The visible 4.0.8 native-control handoff worked in testing. Check the resulting state after the 4.0.9 temporary tab closes, and compare attribution with the original post’s media source.
 
 ## Before distributing the extension
 
