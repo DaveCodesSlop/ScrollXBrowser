@@ -1,6 +1,6 @@
 # ScrollXBrowser development
 
-The current documented local build is **4.0.9 beta**. Related Videos has been tried in Zen. Live verification in standard desktop Firefox is pending. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
+The current documented local build is **4.1.1 beta**. User testing confirmed accurate follow status and following without leaving the viewer. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
 
 ## Local development and public GitHub
 
@@ -11,17 +11,13 @@ The current documented local build is **4.0.9 beta**. Related Videos has been tr
 
 ## Behaviour to preserve
 
-1. **Keep reposts deliberate.** One tap of **S** opens the action menu. Two quick taps like and three bookmark. To repost, open the menu, pause briefly, then hold **S** for 0.7 seconds. Repeat the same gesture to undo an active action. Holding **S** from a closed menu should only open it.
+1. **Keep Like deliberate.** One tap of **S** opens the menu. Two quick taps like or unlike the current clip. A triple tap or hold leaves the post state unchanged.
 2. **Keep each action tied to its clip.** Navigating away cancels an unfinished shortcut. Once the viewer sends an action, it stays tied to the original post. If the action cannot be confirmed, show the available error details and offer **Open post on X** for the affected post.
 3. **Keep both playback modes usable.** Related Videos starts from the clicked clip and lets viewers revisit earlier clips in that session. Timeline Slideshow remains available from the toolbar if recommendations stop working.
 
 ## Next beta priorities
 
-Stabilise like, repost, and bookmark toggles, with the one-handed **S** controls as the primary test path. Defer caption and other UI refinements while validating post actions.
-
-- The visible native-control handoff for fetched clips worked in 4.0.8. In 4.0.9, reposts and bookmarks use a temporary background tab when the native control is unavailable on the viewer page. Verify both directions against the actual state on X, including after the tab closes.
-- Liking was consistent in earlier testing. Verify like and unlike in the current build across playback modes and compare the shortcut with the viewer button.
-- Use the [4.0.9 post-action checklist](TESTING.md#verify-post-actions-in-409) to reproduce failures. Compare gesture recognition, target selection, and confirmation, and record whether X’s own controls work on the same post.
+Bookmark and Repost are deferred. Preserve the Like/Unlike behaviour, accurate follow status, and uninterrupted playback during following. Run the [4.1.1 checks](TESTING.md#verify-411-beta) on starting and fetched clips. Review the undocumented web-client requests for follow changes and for likes on fetched clips before release.
 
 ## Before distributing the extension
 
