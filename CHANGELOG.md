@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.0.7 beta
+
+- Close the one-handed action menu after four seconds of inactivity.
+- Filter recently viewed posts and matching video IDs from new recommendations in the current tab.
+- Log where a clip came from, whether native controls were present, endpoint candidate counts, elapsed time, and response structure.
+
 ## 4.0.6 beta
 
 - Repeat a one-handed shortcut to undo its action. Double-tap **S** to unlike, triple-tap **S** to remove a bookmark, or hold **S** with the menu open to undo a repost.
