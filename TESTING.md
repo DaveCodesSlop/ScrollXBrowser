@@ -28,6 +28,12 @@ For a bug, include exact steps, expected versus actual behaviour, and the visibl
 - [ ] Enable **Bookmark and repost log**. On a starting clip, bookmark through X’s own controls, then try the viewer’s bookmark shortcut on a recommended clip whose post is absent from the page. Verify whether it appears in X Bookmarks.
 - [ ] If an action fails, export the log and record whether it shows `endpoint-observed`, `endpoint-accepted`, or `endpoint-bundle`, along with the response status and visible error text. Check whether **Open post on X** opens the intended post.
 
+## Verify one-handed toggles in 4.0.6
+
+- [ ] Double-tap **S** to like, then repeat to unlike. Triple-tap **S** to save a bookmark, then repeat to remove it.
+- [ ] Open the menu and hold **S** to repost a test post. Release **S** and repeat the hold to undo the repost. Verify both changes on X.
+- [ ] Repeat on the starting clip and on a recommended clip. If an action fails, export the log and check the post directly on X.
+
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
