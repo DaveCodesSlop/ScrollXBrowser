@@ -40,6 +40,13 @@ For a bug, include exact steps, expected versus actual behaviour, and the visibl
 - [ ] Watch several recommendations, then start another viewer session in the same tab. Check for repeated posts or the same video shared in different posts. Verify that scrolling backward still revisits clips from the active session.
 - [ ] With logging enabled, compare attempts on the starting clip and on clips fetched by the viewer. Check that the export shows clip origin, native control availability, and response structure for failures.
 
+## Verify native actions and post captions in 4.0.8
+
+- [ ] Repost and bookmark a starting clip, then undo both actions. Confirm each change on X.
+- [ ] Repeat on a recommended clip whose post is absent from the page. Check that the new tab opens the exact post, the action toggles there, and the viewer stays on the same clip when you return.
+- [ ] Check the author name and username on starting and recommended clips. Expand a long caption, open a hashtag, and verify the next clip starts with a collapsed caption.
+- [ ] Follow and unfollow a test account from the caption and verify the state both in the viewer and on the author’s X profile.
+
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
