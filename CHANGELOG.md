@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.0.5 beta
+
+- Prefer action endpoints already used by X in the current tab, and record how the viewer selected the endpoint in the troubleshooting log.
+
 ## 4.0.4 beta
 
 - Add an optional local bookmark and repost log with JSON export and a clear button.
