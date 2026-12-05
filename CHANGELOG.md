@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.0.2 beta
+
+- Tap **S** once to open the post actions menu, twice to like, or three times to bookmark.
+- Open the menu and hold **S** for 0.7 seconds to repost.
+
 ## 4.0.1 beta
 
 - Recognises more repost and bookmark confirmations. If X reports an action was already done, the viewer updates its button state to match.
