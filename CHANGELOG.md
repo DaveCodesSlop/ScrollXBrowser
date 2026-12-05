@@ -1,5 +1,17 @@
 # Changelog
 
+## 4.1.1 beta
+
+- Remove the playlist position counter and keep the playback progress indicator.
+- Check the displayed author’s current follow state and allow following and unfollowing from the viewer. User testing confirmed that following worked without leaving the viewer and that the displayed state was accurate in the cases tested.
+- Open viewer links in the current tab and remove the follow tab handoff.
+
+## 4.1 beta
+
+- Limit viewer post actions to Like and Unlike. Bookmark and Repost are deferred. Use **Open post on X** to access X’s controls.
+- Keep **S** to open the menu and two quick taps to toggle Like. Triple taps and holds leave the post state unchanged.
+- Remove the Timeline Slideshow button from the popup and retain the mode through an assignable Firefox extension shortcut.
+
 ## 4.0.9 beta
 
 - Use a temporary background tab for reposts and bookmarks on fetched clips so the viewer stays in focus.
