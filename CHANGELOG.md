@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.0.3 beta
+
+- Use X’s own post controls when the displayed clip has a matching post on the page.
+- Look for bookmark and repost endpoints in additional X bundles. Try an alternate endpoint after a bare 404 and show the original post link if the action cannot be confirmed.
+
 ## 4.0.2 beta
 
 - Tap **S** once to open the post actions menu, twice to like, or three times to bookmark.
