@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.0.6 beta
+
+- Repeat a one-handed shortcut to undo its action. Double-tap **S** to unlike, triple-tap **S** to remove a bookmark, or hold **S** with the menu open to undo a repost.
+
 ## 4.0.5 beta
 
 - Prefer action endpoints already used by X in the current tab, and record how the viewer selected the endpoint in the troubleshooting log.
