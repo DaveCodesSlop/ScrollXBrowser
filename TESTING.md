@@ -24,6 +24,11 @@ Record the browser and version, OS, extension version, playback mode, clip type,
 - [x] User testing confirmed the viewer layout and click-to-close backdrop.
 - [ ] On a reposted video, verify whether the **From** row identifies and links to the original video when X provides source attribution.
 
+## Verify edge navigation in 4.2.1
+
+- [ ] Move the mouse near each edge on portrait and landscape clips. Check that the arrow fades after the mouse stops and that clicking the same edge still navigates.
+- [ ] Check the previous edge on the first clip and the next edge while a recommendation loads. Verify that centre clicks still toggle playback and the dimmed backdrop still closes the viewer.
+
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
