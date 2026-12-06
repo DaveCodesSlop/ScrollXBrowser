@@ -1,6 +1,6 @@
 # ScrollXBrowser development
 
-The current documented local build is **4.1.1 beta**. User testing confirmed accurate follow status and following without leaving the viewer. See the [changelog](CHANGELOG.md) and the [Firefox testing checklist](TESTING.md).
+The current documented local build is **4.2**. User testing confirmed the viewer layout and backdrop dismissal. The [4.2 checklist](TESTING.md#verify-the-42-viewer) tracks the remaining attribution check.
 
 ## Local development and public GitHub
 
