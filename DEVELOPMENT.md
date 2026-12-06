@@ -1,6 +1,6 @@
 # ScrollXBrowser development
 
-The current documented local build is **4.2**. User testing confirmed the viewer layout and backdrop dismissal. The [4.2 checklist](TESTING.md#verify-the-42-viewer) tracks the remaining attribution check.
+The current documented local build is **4.2.1**. The [edge navigation checks](TESTING.md#verify-edge-navigation-in-421) await live testing. User testing confirmed the viewer layout and backdrop dismissal. The [4.2 checklist](TESTING.md#verify-the-42-viewer) tracks the remaining attribution check.
 
 ## Local development and public GitHub
 
