@@ -2,7 +2,7 @@
 
 ScrollXBrowser improves the experience of watching X videos in desktop Firefox and Firefox-based browsers. It is an unofficial port of Kurucowa’s [Twitter Video Slideshow for Chrome](https://chromewebstore.google.com/detail/twitter-video-slideshow/nnifcjjmjcchfkjbliiedjeapekeogoi).
 
-**Current version: 4.2.** User testing confirmed the cinema viewer layout and click-to-close backdrop. The extension source and XPI are kept local while redistribution permission is pending.
+**Current version: 4.2.1.** User testing confirmed the cinema viewer layout and click-to-close backdrop. The extension source and XPI are kept local while redistribution permission is pending.
 
 ## How it works
 
@@ -16,6 +16,7 @@ ScrollXBrowser improves the experience of watching X videos in desktop Firefox a
 | Control | Action |
 | --- | --- |
 | **A** / **D** | Previous / next clip |
+| Click the left / right edge of the video stage | Previous / next clip |
 | Scroll up / down | Previous / next clip in Related Videos |
 | **S** | Open the post actions menu |
 | **S** twice quickly | Like or unlike the current clip with the menu open or closed |
