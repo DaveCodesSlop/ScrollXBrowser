@@ -29,6 +29,12 @@ Record the browser and version, OS, extension version, playback mode, clip type,
 - [ ] Move the mouse near each edge on portrait and landscape clips. Check that the arrow fades after the mouse stops and that clicking the same edge still navigates.
 - [ ] Check the previous edge on the first clip and the next edge while a recommendation loads. Verify that centre clicks still toggle playback and the dimmed backdrop still closes the viewer.
 
+## Verify playback continuity in 4.2.2
+
+- [ ] Let a recommendation end with the next clip ready and again with a slow connection. Check that the current frame and **Loading next clip…** stay visible while needed and that only one clip advances.
+- [ ] Refresh X and start another session. Verify that new recommendations skip recent repeats, that deliberately opening a recent clip still works, and that previous navigation revisits clips from the active session.
+- [ ] In fullscreen, verify that controls fade during playback and return on pointer movement, keyboard focus, or pause. Check that they stay visible in cinema mode.
+
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
