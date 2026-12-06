@@ -1,5 +1,16 @@
 # Changelog
 
+## 4.2
+
+- Put the video above the playback controls and centre the post card below them. Long captions scroll within the card, and fullscreen gives the video and controls the available space.
+- Click the dimmed background to close the viewer.
+- User testing confirmed the viewer layout and backdrop dismissal. Attribution on reposted videos still needs a live check.
+
+## 4.1.2 beta
+
+- Play the next video automatically by default, with a looping option in the popup.
+- Open the viewer over the dimmed feed. Double-click the video or use the fullscreen button to switch views.
+
 ## 4.1.1 beta
 
 - Remove the playlist position counter and keep the playback progress indicator.
