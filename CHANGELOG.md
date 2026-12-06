@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.2.2
+
+- Prepare the next fetched video during playback. Keep the current frame visible and show **Loading next clip…** when auto-advance is waiting.
+- Keep a bounded recent-clip history in local extension storage so new recommendations can skip repeats across refreshes.
+- Fade fullscreen playback controls after inactivity. Mouse movement, keyboard focus, or pausing brings them back.
+
 ## 4.2.1
 
 - Click the left or right edge of the video stage to go back or forward. The arrows appear with mouse movement and fade after a short pause.
