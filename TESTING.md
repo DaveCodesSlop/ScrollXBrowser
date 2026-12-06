@@ -19,6 +19,11 @@ Record the browser and version, OS, extension version, playback mode, clip type,
 - [ ] Check **A**, **D**, and **Esc**. Confirm that scrolling backward still revisits the clips in the current session.
 - [ ] Check a long caption, hashtag links, the author’s picture and username, and the **From** link on a video with source attribution. Verify follow and unfollow on a test account.
 
+## Verify the 4.2 viewer
+
+- [x] User testing confirmed the viewer layout and click-to-close backdrop.
+- [ ] On a reposted video, verify whether the **From** row identifies and links to the original video when X provides source attribution.
+
 ## Before a public release
 
 - [ ] Confirm redistribution rights or get written permission for the original Chrome code and icons before publishing the source or XPI. Don’t apply a licence to third-party material without the right to do so.
