@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.2.1
+
+- Click the left or right edge of the video stage to go back or forward. The arrows appear with mouse movement and fade after a short pause.
+
 ## 4.2
 
 - Put the video above the playback controls and centre the post card below them. Long captions scroll within the card, and fullscreen gives the video and controls the available space.
