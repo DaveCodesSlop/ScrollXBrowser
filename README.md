@@ -2,14 +2,16 @@
 
 ScrollXBrowser improves the experience of watching X videos in desktop Firefox and Firefox-based browsers. It is an unofficial port of Kurucowa’s [Twitter Video Slideshow for Chrome](https://chromewebstore.google.com/detail/twitter-video-slideshow/nnifcjjmjcchfkjbliiedjeapekeogoi).
 
-**Current version: 4.2.1.** User testing confirmed the cinema viewer layout and click-to-close backdrop. The extension source and XPI are kept local while redistribution permission is pending.
+**Current version: 4.2.2.** User testing confirmed the cinema viewer layout and click-to-close backdrop. The extension source and XPI are kept local while redistribution permission is pending.
 
 ## How it works
 
-- **Related Videos:** Click a video on X to open the viewer over the dimmed feed, starting with the clip you chose. Scroll down for X’s next recommendation or up to revisit clips in this session. The next available clip plays when the current one ends. Choose **Loop current video** in the popup to keep looping. New recommendations skip recently viewed posts and matching video IDs in the current tab. This mode requires a signed-in X session.
+- **Related Videos:** Click a video on X to open the viewer over the dimmed feed, starting with the clip you chose. Scroll down for X’s next recommendation or up to revisit clips in this session. The next available clip plays when the current one ends. Choose **Loop current video** in the popup to keep looping. A short history of post and video IDs is kept locally to skip recent repeats across refreshes. This mode requires a signed-in X session.
 - **Timeline Slideshow:** Assign **Open Timeline Slideshow** in Firefox’s Manage Extension Shortcuts to play media from the current page in order. The popup still controls the image options.
 - **Post actions:** Like or unlike the current clip with the viewer button or two quick **S** taps. Bookmark and Repost are deferred. Use **Open post on X** for X’s controls.
 - **Post captions:** See the author’s profile picture, name, and username. Expand long captions, open hashtags, and follow or unfollow the author without leaving the viewer. A **From** link shows X’s source attribution when available. Links open in the current tab.
+
+Related Videos prepares the next fetched clip while you watch. Fullscreen controls fade during playback and return on pointer movement, keyboard focus, or pause.
 
 ## Controls
 
@@ -30,7 +32,7 @@ The action menu closes after four seconds of inactivity.
 
 - **Reposted video attribution.** The **From** row uses source attribution when X provides it. Its behaviour on reposted videos still needs a live check.
 - **Bookmark and Repost are deferred.** Use **Open post on X** for these actions.
-- **Recommendation variety.** Similar clips can still recur after refreshing the page, which clears the viewer’s in-memory deduplication history.
+- **Recommendation variety.** X can still return similar clips. The viewer’s recent history filters exact post and media repeats.
 
 ## Site access and limitations
 
